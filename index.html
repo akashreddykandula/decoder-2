@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secure Message Decoder</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Secure Message Encoder/Decoder</h1>
+
+    <textarea id="messageInput" placeholder="Type your message here..."></textarea>
+
+    <input type="password" id="secretKey" placeholder="Enter secret key" />
+
+    <div class="controls">
+      <button id="encodeBtn">Encode</button>
+      <button id="decodeBtn">Decode</button>
+      <button id="copyBtn">Copy</button>
+    </div>
+
+    <h3>Output:</h3>
+    <textarea id="output" readonly></textarea>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
